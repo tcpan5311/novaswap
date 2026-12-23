@@ -1,0 +1,15 @@
+export const PAGE_ADDRESSES = [
+	"/",
+	"/pools",
+	"/positions",
+	"/portfolio",
+	"/positions/create",
+	"/pools/create",
+	"/positions/details",
+	"/portfolio/tokens",
+	"/portfolio/pools",
+	"/portfolio/nfts",
+	"/portfolio/activity",
+	"/limit",
+	"/send",
+]

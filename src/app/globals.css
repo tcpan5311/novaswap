@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+	--font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+	--font-weight-heavy: 750;
+
+	--breakpoint-sm: 48rem;
+	--breakpoint-md: 62rem;
+	--breakpoint-lg: 75rem;
+	--breakpoint-xl: 88rem;
+
+	--text-2xs: 0.6875rem;
+	--text-2xs--line-height: 1.125rem;
+	--text-xs: 0.75rem;
+	--text-xs--line-height: 1.4;
+	--text-sm: 0.875rem;
+	--text-sm--line-height: 1.45;
+	--text-base: 1rem;
+	--text-base--line-height: 1.55;
+	--text-lg: 1.125rem;
+	--text-lg--line-height: 1.6;
+	--text-xl: 1.25rem;
+	--text-xl--line-height: 1.65;
+
+	--color-gray-50: #f8f9fa;
+	--color-gray-100: #f1f3f5;
+	--color-gray-200: #e9ecef;
+	--color-gray-300: #dee2e6;
+	--color-gray-400: #ced4da;
+	--color-gray-500: #adb5bd;
+	--color-gray-600: #868e96;
+	--color-gray-700: #495057;
+	--color-gray-900: #212529;
+
+	--color-purple-50: #f8f2ff;
+	--color-purple-100: #e0bfff;
+	--color-purple-600: #7c00f6;
+	--color-purple-700: #6600cc;
+	--color-purple-800: #4f0099;
+	--color-purple-900: #390066;
+	--color-negative: #fa5252;
+	--color-positive: #40c057;
+
+	--shadow-xs: 0 1px 3px rgb(0 0 0 / 5%), 0 1px 2px rgb(0 0 0 / 10%);
+	--shadow-sm: 0 1px 3px rgb(0 0 0 / 5%), 0 10px 15px -5px rgb(0 0 0 / 5%), 0 7px 7px -5px rgb(0 0 0 / 4%);
+	--shadow-md: 0 1px 3px rgb(0 0 0 / 5%), 0 20px 25px -5px rgb(0 0 0 / 5%), 0 10px 10px -5px rgb(0 0 0 / 4%);
+	--shadow-xl: 0 1px 3px rgb(0 0 0 / 5%), 0 36px 28px -7px rgb(0 0 0 / 5%), 0 17px 17px -7px rgb(0 0 0 / 4%);
+}
